@@ -1,5 +1,5 @@
 
-# dorama. — Drama Streaming Platform
+# dorama. - Drama Streaming Platform
 
 **UI/UX Design | Figma | Work in Progress**
 
