@@ -1,4 +1,4 @@
-# dorama. — Drama Streaming Platform
+# dorama. - Drama Streaming Platform
 
 **UI/UX Design · Figma · Work in Progress**
 
@@ -12,13 +12,13 @@ An ongoing UI/UX design concept for a drama streaming platform, focused on helpi
 
 ## Design Preview
 
-### 01 — Homepage (Design Complete)
+### 01 - Homepage (Design Complete)
 
 ![dorama. homepage design](screenshots/homepage.png)
 
 The homepage includes a search bar, a weekly top-five drama section with ratings, a continue-watching area showing episode progress, and a latest-updates section.
 
-### 02 — Drama Catalog (In Progress)
+### 02 - Drama Catalog (In Progress)
 
 ![dorama. catalog design in progress](screenshots/catalog-progress.png)
 
@@ -35,7 +35,7 @@ The current catalog layout explores a poster-based grid with ratings and control
 - [x] Initial wireframes and information structure
 - [x] Visual direction and color palette
 - [x] Homepage UI design
-- [ ] Catalog UI design — in progress
+- [ ] Catalog UI design - in progress
 - [ ] Drama detail page
 - [ ] Episode selection and player UI
 - [ ] Search and filter flows
@@ -48,7 +48,7 @@ Drama details, cast and translation information, episode selection, reviews, adv
 
 ## Tools & Scope
 
-**Figma** — visual interface and screen layout design.
+**Figma** - visual interface and screen layout design.
 
 This repository documents **design work only**. It does not contain a functional streaming website, backend, or deployed application. The catalog and remaining screens may change during the design process.
 
