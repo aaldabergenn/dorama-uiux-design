@@ -1,92 +1,57 @@
+# dorama. — Drama Streaming Platform
 
-# dorama. - Drama Streaming Platform
+**UI/UX Design · Figma · Work in Progress**
 
-**UI/UX Design | Figma | Work in Progress**
+An ongoing UI/UX design concept for a drama streaming platform, focused on helping users discover series and continue watching with a clear, visually consistent interface.
 
-A UI/UX design project for a drama streaming platform, focused on creating a visually consistent and intuitive viewing experience.
-
-The project is currently in its early design stage. I am developing the interface in Figma, starting with the homepage, content discovery, and continue-watching experience.
-
-> **Project Status:** In Progress  
-> **Current Stage:** Homepage UI Design  
+> **Project status:** Work in Progress  
+> **Completed:** Homepage UI design  
+> **Currently designing:** Drama catalog  
 > **Tool:** Figma  
 > **Designer:** Assel Aldabergen
 
----
-
-## Project Overview
-
-dorama. is a concept for a streaming platform dedicated to Asian dramas.
-
-The goal is to design an interface where users can easily discover dramas, explore detailed information, find episodes, and continue watching from where they left off.
-
-The project focuses on clear navigation, organized content, and a comfortable browsing experience.
-
 ## Design Preview
 
-### Homepage — Current Progress
+### 01 — Homepage (Design Complete)
 
-![dorama Homepage](screenshots/homepage.png)
+![dorama. homepage design](screenshots/homepage.png)
 
-The current homepage design includes:
+The homepage includes a search bar, a weekly top-five drama section with ratings, a continue-watching area showing episode progress, and a latest-updates section.
 
-- **Navigation:** Logo, search bar, homepage and catalog links, and user profile access.
-- **Top 5 Dramas:** Weekly popular titles displayed with posters and ratings.
-- **Continue Watching:** A section showing previously watched dramas, episode numbers, timestamps, and progress indicators.
+### 02 — Drama Catalog (In Progress)
 
-The interface uses a soft neutral background with burgundy and muted pink accents, combining minimal layouts with a clean visual hierarchy.
+![dorama. catalog design in progress](screenshots/catalog-progress.png)
 
-## Planned Features
+The current catalog layout explores a poster-based grid with ratings and controls for random discovery, sorting, filters, and mood-based recommendations. These are **design concepts**, not implemented website features. The catalog UI is still being refined.
 
-The following features are part of the initial design concept and have not yet been fully designed or implemented.
+## Project Goals
 
-- Drama catalog with advanced search and filtering
-- Detailed drama pages with cast information and ratings
-- Episode and translation selection
-- Video player interface
-- Episode-specific discussions and reviews
-- Random drama discovery
-- Mood-based drama recommendations
+- Make drama discovery and browsing simple and visually clear.
+- Keep episode progress easy to recognize at a glance.
+- Create a consistent visual language across the homepage, catalog, and future viewing screens.
 
-## Design Process
+## Design Progress
 
-### 01. Wireframing
+- [x] Initial wireframes and information structure
+- [x] Visual direction and color palette
+- [x] Homepage UI design
+- [ ] Catalog UI design — in progress
+- [ ] Drama detail page
+- [ ] Episode selection and player UI
+- [ ] Search and filter flows
+- [ ] Reusable UI components
+- [ ] Interactive Figma prototype
 
-Created initial low-fidelity wireframes in Figma to explore the structure and navigation of the platform.
+## Planned Experience
 
-[View Initial Wireframes](design/initial-wireframes.pdf)
+Drama details, cast and translation information, episode selection, reviews, advanced filtering, random drama discovery, and mood-based recommendations are planned for later design stages.
 
-### 02. Visual Design — In Progress
+## Tools & Scope
 
-Currently transforming the wireframes into high-fidelity UI screens.
+**Figma** — visual interface and screen layout design.
 
-The homepage is the first screen being developed, with attention to typography, spacing, colors, and content organization.
-
-### 03. Next Steps
-
-- [x] Initial wireframes
-- [x] Initial color palette and visual direction
-- [x] First homepage design
-- [ ] Refine homepage components and interactions
-- [ ] Design drama details page
-- [ ] Design catalog and filtering interface
-- [ ] Design video player and episode selection
-- [ ] Create reusable UI components
-- [ ] Build an interactive Figma prototype
-- [ ] Review and refine the overall user experience
-
-## Tools
-
-**Design:** Figma
-
-## Project Notes
-
-This repository documents an ongoing design process.
-
-The project currently focuses exclusively on UI/UX design. No functional website, backend, or streaming system has been developed.
-
-The interface and planned features may change as the project progresses.
+This repository documents **design work only**. It does not contain a functional streaming website, backend, or deployed application. The catalog and remaining screens may change during the design process.
 
 ---
 
-**Designed by [Assel Aldabergen](https://github.com/aaldabergenn)**
+Designed by [Assel Aldabergen](https://github.com/aaldabergenn).
